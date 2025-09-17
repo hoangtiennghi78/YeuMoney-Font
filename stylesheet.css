@@ -1,0 +1,234 @@
+@font-face {
+    font-family: 'SPP';
+    src: url('SPP-BoldItalic.eot');
+    src: url('SPP-BoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('SPP-BoldItalic.woff2') format('woff2'),
+        url('SPP-BoldItalic.woff') format('woff'),
+        url('SPP-BoldItalic.ttf') format('truetype'),
+        url('SPP-BoldItalic.svg#SPP-BoldItalic') format('svg');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SPP';
+    src: url('SPP-Black.eot');
+    src: url('SPP-Black.eot?#iefix') format('embedded-opentype'),
+        url('SPP-Black.woff2') format('woff2'),
+        url('SPP-Black.woff') format('woff'),
+        url('SPP-Black.ttf') format('truetype'),
+        url('SPP-Black.svg#SPP-Black') format('svg');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SPP';
+    src: url('SPP-BlackItalic.eot');
+    src: url('SPP-BlackItalic.eot?#iefix') format('embedded-opentype'),
+        url('SPP-BlackItalic.woff2') format('woff2'),
+        url('SPP-BlackItalic.woff') format('woff'),
+        url('SPP-BlackItalic.ttf') format('truetype'),
+        url('SPP-BlackItalic.svg#SPP-BlackItalic') format('svg');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SPP';
+    src: url('SPP-Bold.eot');
+    src: url('SPP-Bold.eot?#iefix') format('embedded-opentype'),
+        url('SPP-Bold.woff2') format('woff2'),
+        url('SPP-Bold.woff') format('woff'),
+        url('SPP-Bold.ttf') format('truetype'),
+        url('SPP-Bold.svg#SPP-Bold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SPP';
+    src: url('SPP-Italic.eot');
+    src: url('SPP-Italic.eot?#iefix') format('embedded-opentype'),
+        url('SPP-Italic.woff2') format('woff2'),
+        url('SPP-Italic.woff') format('woff'),
+        url('SPP-Italic.ttf') format('truetype'),
+        url('SPP-Italic.svg#SPP-Italic') format('svg');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SPP';
+    src: url('SPP-ExtraLightItalic.eot');
+    src: url('SPP-ExtraLightItalic.eot?#iefix') format('embedded-opentype'),
+        url('SPP-ExtraLightItalic.woff2') format('woff2'),
+        url('SPP-ExtraLightItalic.woff') format('woff'),
+        url('SPP-ExtraLightItalic.ttf') format('truetype'),
+        url('SPP-ExtraLightItalic.svg#SPP-ExtraLightItalic') format('svg');
+    font-weight: 200;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SPP';
+    src: url('SPP-ExtraBold.eot');
+    src: url('SPP-ExtraBold.eot?#iefix') format('embedded-opentype'),
+        url('SPP-ExtraBold.woff2') format('woff2'),
+        url('SPP-ExtraBold.woff') format('woff'),
+        url('SPP-ExtraBold.ttf') format('truetype'),
+        url('SPP-ExtraBold.svg#SPP-ExtraBold') format('svg');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SPP';
+    src: url('SPP-ExtraBoldItalic.eot');
+    src: url('SPP-ExtraBoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('SPP-ExtraBoldItalic.woff2') format('woff2'),
+        url('SPP-ExtraBoldItalic.woff') format('woff'),
+        url('SPP-ExtraBoldItalic.ttf') format('truetype'),
+        url('SPP-ExtraBoldItalic.svg#SPP-ExtraBoldItalic') format('svg');
+    font-weight: 800;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SPP';
+    src: url('SPP-ExtraLight.eot');
+    src: url('SPP-ExtraLight.eot?#iefix') format('embedded-opentype'),
+        url('SPP-ExtraLight.woff2') format('woff2'),
+        url('SPP-ExtraLight.woff') format('woff'),
+        url('SPP-ExtraLight.ttf') format('truetype'),
+        url('SPP-ExtraLight.svg#SPP-ExtraLight') format('svg');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SPP';
+    src: url('SPP-SemiBold.eot');
+    src: url('SPP-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('SPP-SemiBold.woff2') format('woff2'),
+        url('SPP-SemiBold.woff') format('woff'),
+        url('SPP-SemiBold.ttf') format('truetype'),
+        url('SPP-SemiBold.svg#SPP-SemiBold') format('svg');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SPP';
+    src: url('SPP-Regular.eot');
+    src: url('SPP-Regular.eot?#iefix') format('embedded-opentype'),
+        url('SPP-Regular.woff2') format('woff2'),
+        url('SPP-Regular.woff') format('woff'),
+        url('SPP-Regular.ttf') format('truetype'),
+        url('SPP-Regular.svg#SPP-Regular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SPP';
+    src: url('SPP-Medium.eot');
+    src: url('SPP-Medium.eot?#iefix') format('embedded-opentype'),
+        url('SPP-Medium.woff2') format('woff2'),
+        url('SPP-Medium.woff') format('woff'),
+        url('SPP-Medium.ttf') format('truetype'),
+        url('SPP-Medium.svg#SPP-Medium') format('svg');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SPP';
+    src: url('SPP-MediumItalic.eot');
+    src: url('SPP-MediumItalic.eot?#iefix') format('embedded-opentype'),
+        url('SPP-MediumItalic.woff2') format('woff2'),
+        url('SPP-MediumItalic.woff') format('woff'),
+        url('SPP-MediumItalic.ttf') format('truetype'),
+        url('SPP-MediumItalic.svg#SPP-MediumItalic') format('svg');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SPP';
+    src: url('SPP-LightItalic.eot');
+    src: url('SPP-LightItalic.eot?#iefix') format('embedded-opentype'),
+        url('SPP-LightItalic.woff2') format('woff2'),
+        url('SPP-LightItalic.woff') format('woff'),
+        url('SPP-LightItalic.ttf') format('truetype'),
+        url('SPP-LightItalic.svg#SPP-LightItalic') format('svg');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SPP';
+    src: url('SPP-Light.eot');
+    src: url('SPP-Light.eot?#iefix') format('embedded-opentype'),
+        url('SPP-Light.woff2') format('woff2'),
+        url('SPP-Light.woff') format('woff'),
+        url('SPP-Light.ttf') format('truetype'),
+        url('SPP-Light.svg#SPP-Light') format('svg');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SPP';
+    src: url('SPP-SemiBoldItalic.eot');
+    src: url('SPP-SemiBoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('SPP-SemiBoldItalic.woff2') format('woff2'),
+        url('SPP-SemiBoldItalic.woff') format('woff'),
+        url('SPP-SemiBoldItalic.ttf') format('truetype'),
+        url('SPP-SemiBoldItalic.svg#SPP-SemiBoldItalic') format('svg');
+    font-weight: 600;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SPP';
+    src: url('SPP-ThinItalic.eot');
+    src: url('SPP-ThinItalic.eot?#iefix') format('embedded-opentype'),
+        url('SPP-ThinItalic.woff2') format('woff2'),
+        url('SPP-ThinItalic.woff') format('woff'),
+        url('SPP-ThinItalic.ttf') format('truetype'),
+        url('SPP-ThinItalic.svg#SPP-ThinItalic') format('svg');
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SPP';
+    src: url('SPP-Thin.eot');
+    src: url('SPP-Thin.eot?#iefix') format('embedded-opentype'),
+        url('SPP-Thin.woff2') format('woff2'),
+        url('SPP-Thin.woff') format('woff'),
+        url('SPP-Thin.ttf') format('truetype'),
+        url('SPP-Thin.svg#SPP-Thin') format('svg');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
